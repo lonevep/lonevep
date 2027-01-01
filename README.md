@@ -1,6 +1,6 @@
 ![状态](https://img.shields.io/badge/状态-持续加班加点更新-brightgreen?style=flat-square)   ![访客](https://komarev.com/ghpvc/?username=lonevep&color=blueviolet&style=flat-square&label=访客) 
 
-![打字机](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&lines=Hello%2C+World!;欢迎来到 lone_vep 的主页 !;Keep+coding%2C+keep+curious)
+![打字机](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&lines=Hello%2C+World!;欢迎来到 lone_vep 的主页 !;Keep+coding%2C+keep+curious)
 
 ![关注者](https://img.shields.io/github/followers/lonevep?style=for-the-badge&label=%E5%85%B3%E6%B3%A8%E8%80%85&color=0969da)
 ![Star](https://img.shields.io/github/stars/lonevep?style=for-the-badge&label=Star&color=yellow)
