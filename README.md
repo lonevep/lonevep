@@ -7,6 +7,7 @@
 ![打字机](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&lines=Hello%2C+World!;欢迎来到我的主页;Keep+coding%2C+keep+curious)
 
 ![技能](https://skillicons.dev/icons?i=python,js,github,mysql,vscode&perline=12)
+
 ![Streak](https://streak-stats.demolab.com?user=lonevep&theme=tokyonight&hide_border=true&locale=zh_Hans)
 
 ![Languages](https://github-readme-stats.vercel.app/top-langs/?username=lonevep&layout=compact&theme=tokyonight&hide_border=true)
