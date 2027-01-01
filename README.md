@@ -4,7 +4,7 @@
 ![Star](https://img.shields.io/github/stars/lonevep?style=for-the-badge&label=Star&color=yellow)
 ![公开仓库](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Flonevep&query=%24.public_repos&label=%E5%85%AC%E5%BC%80%E4%BB%93%E5%BA%93&style=for-the-badge&color=success)
 
-![打字机](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&lines=Hello%2C+World!;欢迎来到我的主页 !;Keep+coding%2C+keep+curious)
+![打字机](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&lines=Hello%2C+World!;欢迎来到我的主页;Keep+coding%2C+keep+curious)
 
 ![分割条](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
