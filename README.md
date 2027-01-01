@@ -10,9 +10,13 @@
 ![技能](https://skillicons.dev/icons?i=python,js,github,mysql,vscode&perline=12)
 
 ![Streak](https://streak-stats.demolab.com?user=lonevep&theme=tokyonight&hide_border=true&locale=zh_Hans)
-
 ![贡献热力图](https://ghchart.rshah.org/0969da/lonevep)
 
 ![贪吃蛇](https://raw.githubusercontent.com/lonevep/lonevep/output/github-contribution-grid-snake.svg)
 
 ![分割条](https://img.shields.io/badge/──────────────────-8A2BE2?style=flat-square&labelColor=8A2BE2)
+
+
+| | |
+| --- | --- |
+| ![左卡：贡献热力图](https://ghchart.rshah.org/0969da/lonevep) | ![右卡：连续提交](https://streak-stats.demolab.com?user=lonevep&theme=tokyonight&hide_border=true&locale=zh_Hans) |
